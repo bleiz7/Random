@@ -1,9 +1,7 @@
 import random
-import colorama
-from colorama import init
-init()
-from colorama import Fore, Back, Style
+from colorama import init, Fore, Style
 
+init()
 
 attempts = 0
 points = input(Fore.GREEN + "Выберете кольчество чисел 20/50/100 ")
@@ -30,7 +28,7 @@ if  points == "20" and level == "1":
             elif guess > secret:
                 print("Меньше! Число делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
 
 
         if secret % 2 != 0:
@@ -39,7 +37,7 @@ if  points == "20" and level == "1":
             elif guess > secret:
                 print("Меньше! Число не делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
                 break
 
         if attempts == 10:
@@ -69,7 +67,7 @@ if points == "50" and level == "1":
             elif guess > secret:
                 print("Меньше! Число делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
 
         if secret % 2 != 0:
             if guess < secret:
@@ -77,7 +75,7 @@ if points == "50" and level == "1":
             elif guess > secret:
                 print("Меньше! Число не делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
                 break
 
         if attempts == 20:
@@ -107,7 +105,7 @@ if points == "100" and level == "1":
             elif guess > secret:
                 print("Меньше! Число делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
 
         if secret % 2 != 0:
             if guess < secret:
@@ -115,7 +113,7 @@ if points == "100" and level == "1":
             elif guess > secret:
                 print("Меньше! Число не делится на 2!")
             else:
-                print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+                print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
                 break
 
         if attempts == 30:
@@ -142,7 +140,7 @@ if points == "20" and level == "2":
         if guess != secret:
             print("Неверно!")
         else:
-            print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+            print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
             break
 
         if attempts == 5:
@@ -169,7 +167,7 @@ if points == "50" and level == "2":
         if guess != secret:
             print("Неверно!")
         else:
-            print("Правильно! это число:", guess, "Вы угадали за", attempts, "попыток.")
+            print("Правильно! это число:", Fore.RED + str(guess),Style.RESET_ALL, Fore.GREEN + "Вы угадали за",Style.RESET_ALL, Fore.RED + str(attempts),Style.RESET_ALL, Fore.GREEN + "попыток.")
             break
 
         if attempts == 10:
